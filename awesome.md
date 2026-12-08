@@ -2,7 +2,7 @@
 
 Open-source, self-hostable alternatives to popular SaaS, each with a **Self-Host Health Score** (live GitHub activity, releases, stars and forks) and a **deploy footprint** with sources and a confidence level (minimum RAM, database, ARM64 and Raspberry Pi support, one-click deploy).
 
-Interactive site: https://selfhostscore.com. Dataset: https://selfhostscore.com/api/tools.json. Methodology: https://selfhostscore.com/methodology/. Updated 2026-12-07.
+Interactive site: https://selfhostscore.com. Dataset: https://selfhostscore.com/api/tools.json. Methodology: https://selfhostscore.com/methodology/. Updated 2026-12-08.
 
 ## Airtable alternatives
 
@@ -21,7 +21,7 @@ Full details, sources and badges: https://selfhostscore.com/alternatives/airtabl
 |---|---|---|---|---|---|---|
 | [AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) | 99 | 80k | PostgreSQL | about 2048 MB | Yes | Yes |
 | [AFFiNE](https://github.com/toeverything/AFFiNE) | 98 | 83k | PostgreSQL | 2048 MB | Yes | Yes |
-| [Outline](https://github.com/outline/outline) | 98 | 41k | PostgreSQL | 512 MB | Yes | Yes |
+| [Outline](https://github.com/outline/outline) | 98 | 42k | PostgreSQL | 512 MB | Yes | Yes |
 | [Docmost](https://github.com/docmost/docmost) | 95 | 23k | PostgreSQL | about 1024 MB | Yes | Yes |
 
 Full details, sources and badges: https://selfhostscore.com/alternatives/notion/
@@ -41,7 +41,7 @@ Full details, sources and badges: https://selfhostscore.com/alternatives/retool/
 
 | Alternative | Health | Stars | Database | Min RAM | ARM64 / Pi | One-click |
 |---|---|---|---|---|---|---|
-| [n8n](https://github.com/n8n-io/n8n) | 100 | 213k | SQLite | 2048 MB | Yes | Yes |
+| [n8n](https://github.com/n8n-io/n8n) | 100 | 214k | SQLite | 2048 MB | Yes | Yes |
 | [Activepieces](https://github.com/activepieces/activepieces) | 97 | 26k | PostgreSQL | 4096 MB | Yes | Yes |
 | [Automatisch](https://github.com/automatisch/automatisch) | 43 | 14k | PostgreSQL | about 2048 MB | Yes | Yes |
 
@@ -80,7 +80,7 @@ Full details, sources and badges: https://selfhostscore.com/alternatives/slack/
 
 | Alternative | Health | Stars | Database | Min RAM | ARM64 / Pi | One-click |
 |---|---|---|---|---|---|---|
-| [Outline](https://github.com/outline/outline) | 98 | 41k | PostgreSQL | 512 MB | Yes | Yes |
+| [Outline](https://github.com/outline/outline) | 98 | 42k | PostgreSQL | 512 MB | Yes | Yes |
 | [Wiki.js](https://github.com/requarks/wiki) | 97 | 29k | PostgreSQL | 512 MB | Yes | Yes |
 | [BookStack](https://github.com/BookStackApp/BookStack) | 96 | 19k | MySQL >= 8 | about 1024 MB | No | Yes |
 
@@ -190,7 +190,7 @@ Full details, sources and badges: https://selfhostscore.com/alternatives/loom/
 |---|---|---|---|---|---|---|
 | [Listmonk](https://github.com/knadh/listmonk) | 96 | 25k | PostgreSQL | 512 MB | Yes | Yes |
 | [Mautic](https://github.com/mautic/mautic) | 95 | 11k | MySQL/MariaDB | about 2048 MB | Yes | Yes |
-| [phpList](https://github.com/phpList/phplist3) | 85 | 883 | MySQL/MariaDB | about 512 MB | No | No |
+| [phpList](https://github.com/phpList/phplist3) | 85 | 885 | MySQL/MariaDB | about 512 MB | No | No |
 
 Full details, sources and badges: https://selfhostscore.com/alternatives/mailchimp/
 
