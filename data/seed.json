@@ -3850,6 +3850,40 @@
           ]
         }
       ]
+    },
+    {
+      "name": "UptimeRobot",
+      "slug": "uptimerobot",
+      "category": "Uptime monitoring",
+      "homepage": "https://uptimerobot.com",
+      "blurb": "Website availability monitoring and status pages. Self-hostable alternatives keep check history and site configuration on your own server.",
+      "alternatives": [
+        {
+          "name": "SiteWatcher",
+          "slug": "sitewatcher",
+          "github": "NikKurkov/sitewatcher",
+          "homepage": "https://github.com/NikKurkov/sitewatcher",
+          "description": "Self-hosted website monitoring with response-time history, TLS and domain expiry checks, and public status pages.",
+          "footprint": {
+            "database": "SQLite (embedded)",
+            "minRamMB": 0,
+            "arm64": true,
+            "deploy": [
+              "Docker",
+              "docker-compose",
+              "Python"
+            ],
+            "oneClick": []
+          },
+          "footprintConfidence": "medium",
+          "footprintSources": [
+            "https://github.com/NikKurkov/sitewatcher#get-started",
+            "https://github.com/NikKurkov/sitewatcher/blob/main/docs/usage.en.md",
+            "https://github.com/NikKurkov/sitewatcher/blob/main/.mos/Dockerfile",
+            "https://github.com/NikKurkov/sitewatcher/pkgs/container/sitewatcher"
+          ]
+        }
+      ]
     }
   ]
 }
