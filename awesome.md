@@ -2,7 +2,7 @@
 
 Open-source, self-hostable alternatives to popular SaaS, each with a **Self-Host Health Score** (live GitHub activity, releases, stars and forks) and a **deploy footprint** with sources and a confidence level (minimum RAM, database, ARM64 and Raspberry Pi support, one-click deploy).
 
-Interactive site: https://selfhostscore.com. Dataset: https://selfhostscore.com/api/tools.json. Methodology: https://selfhostscore.com/methodology/. Updated 2026-12-08.
+Interactive site: https://selfhostscore.com. Dataset: https://selfhostscore.com/api/tools.json. Methodology: https://selfhostscore.com/methodology/. Updated 2026-12-09.
 
 ## Airtable alternatives
 
@@ -62,7 +62,7 @@ Full details, sources and badges: https://selfhostscore.com/alternatives/calendl
 |---|---|---|---|---|---|---|
 | [WeKan](https://github.com/wekan/wekan) | 96 | 21k | MongoDB | 1024 MB | Yes | Yes |
 | [Planka](https://github.com/plankanban/planka) | 94 | 13k | PostgreSQL | 512 MB | Yes | Yes |
-| [Kanboard](https://github.com/kanboard/kanboard) | 93 | 10.0k | PostgreSQL | 256 MB | Yes | Yes |
+| [Kanboard](https://github.com/kanboard/kanboard) | 93 | 10k | PostgreSQL | 256 MB | Yes | Yes |
 
 Full details, sources and badges: https://selfhostscore.com/alternatives/trello/
 
@@ -179,7 +179,7 @@ Full details, sources and badges: https://selfhostscore.com/alternatives/1passwo
 
 | Alternative | Health | Stars | Database | Min RAM | ARM64 / Pi | One-click |
 |---|---|---|---|---|---|---|
-| [Cap](https://github.com/CapSoftware/Cap) | 96 | 26k | MySQL | about 1024 MB | Yes | Yes |
+| [Cap](https://github.com/CapSoftware/Cap) | 97 | 26k | MySQL | about 1024 MB | Yes | Yes |
 | [Screenity](https://github.com/alyssaxuu/screenity) | 95 | 19k | none / embedded | n/a | Yes | No |
 
 Full details, sources and badges: https://selfhostscore.com/alternatives/loom/
@@ -289,7 +289,7 @@ Full details, sources and badges: https://selfhostscore.com/alternatives/github/
 | Alternative | Health | Stars | Database | Min RAM | ARM64 / Pi | One-click |
 |---|---|---|---|---|---|---|
 | [Drone](https://github.com/harness/drone) | 97 | 39k | PostgreSQL | 1024 MB | Yes | No |
-| [Woodpecker CI](https://github.com/woodpecker-ci/woodpecker) | 92 | 8.3k | SQLite | 200 MB | Yes | Yes |
+| [Woodpecker CI](https://github.com/woodpecker-ci/woodpecker) | 92 | 8.4k | SQLite | 200 MB | Yes | Yes |
 | [Concourse](https://github.com/concourse/concourse) | 92 | 7.9k | PostgreSQL | about 2048 MB | Yes | No |
 
 Full details, sources and badges: https://selfhostscore.com/alternatives/circleci/
@@ -399,7 +399,7 @@ Full details, sources and badges: https://selfhostscore.com/alternatives/quickbo
 | Alternative | Health | Stars | Database | Min RAM | ARM64 / Pi | One-click |
 |---|---|---|---|---|---|---|
 | [ERPNext](https://github.com/frappe/erpnext) | 100 | 42k | MariaDB | about 4096 MB | Yes | Yes |
-| [Dolibarr](https://github.com/Dolibarr/dolibarr) | 94 | 7.9k | MariaDB/MySQL | about 512 MB | Yes | Yes |
+| [Dolibarr](https://github.com/Dolibarr/dolibarr) | 94 | 8.0k | MariaDB/MySQL | about 512 MB | Yes | Yes |
 | [Odoo](https://github.com/odoo/odoo) | 80 | 56k | PostgreSQL | about 2048 MB | Yes | Yes |
 
 Full details, sources and badges: https://selfhostscore.com/alternatives/sap/
