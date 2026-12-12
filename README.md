@@ -33,7 +33,7 @@ Open your project's page on the site (`https://selfhostscore.com/self-host/<slug
 
 Data (`data/seed.json`, `data/tools.json`, the tables in this README and `awesome.md`): [CC BY 4.0](DATA-LICENSE.md), free to use, remix and republish with a link to <https://selfhostscore.com>. Code: [MIT](LICENSE).
 
-_Data updated 2026-12-11. The tables below are generated: edit [data/seed.json](data/seed.json), not this file._
+_Data updated 2026-12-12. The tables below are generated: edit [data/seed.json](data/seed.json), not this file._
 
 ## Airtable alternatives
 
@@ -202,7 +202,7 @@ Full details, sources and badges: https://selfhostscore.com/alternatives/docusig
 |---|---|---|---|---|---|---|
 | [Vaultwarden](https://github.com/dani-garcia/vaultwarden) | 98 | 72k | SQLite | 512 MB | Yes | Yes |
 | [Passbolt](https://github.com/passbolt/passbolt_api) | 90 | 6.3k | MariaDB/MySQL | 2048 MB | Yes | Yes |
-| [Padloc](https://github.com/padloc/padloc) | 62 | 2.9k | LevelDB | about 512 MB | No | No |
+| [Padloc](https://github.com/padloc/padloc) | 87 | 2.9k | LevelDB | about 512 MB | No | No |
 
 Full details, sources and badges: https://selfhostscore.com/alternatives/1password/
 
@@ -292,7 +292,7 @@ Full details, sources and badges: https://selfhostscore.com/alternatives/algolia
 |---|---|---|---|---|---|---|
 | [YOURLS](https://github.com/YOURLS/YOURLS) | 93 | 12k | MySQL/MariaDB | about 256 MB | Yes | Yes |
 | [Shlink](https://github.com/shlinkio/shlink) | 90 | 5.5k | MySQL/MariaDB | about 512 MB | Yes | Yes |
-| [Kutt](https://github.com/thedevs-network/kutt) | 88 | 11k | SQLite | about 512 MB | Yes | Yes |
+| [Kutt](https://github.com/thedevs-network/kutt) | 87 | 11k | SQLite | about 512 MB | Yes | Yes |
 
 Full details, sources and badges: https://selfhostscore.com/alternatives/bitly/
 

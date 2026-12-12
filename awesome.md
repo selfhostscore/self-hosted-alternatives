@@ -2,7 +2,7 @@
 
 Open-source, self-hostable alternatives to popular SaaS, each with a **Self-Host Health Score** (live GitHub activity, releases, stars and forks) and a **deploy footprint** with sources and a confidence level (minimum RAM, database, ARM64 and Raspberry Pi support, one-click deploy).
 
-Interactive site: https://selfhostscore.com. Dataset: https://selfhostscore.com/api/tools.json. Methodology: https://selfhostscore.com/methodology/. Updated 2026-12-11.
+Interactive site: https://selfhostscore.com. Dataset: https://selfhostscore.com/api/tools.json. Methodology: https://selfhostscore.com/methodology/. Updated 2026-12-12.
 
 ## Airtable alternatives
 
@@ -171,7 +171,7 @@ Full details, sources and badges: https://selfhostscore.com/alternatives/docusig
 |---|---|---|---|---|---|---|
 | [Vaultwarden](https://github.com/dani-garcia/vaultwarden) | 98 | 72k | SQLite | 512 MB | Yes | Yes |
 | [Passbolt](https://github.com/passbolt/passbolt_api) | 90 | 6.3k | MariaDB/MySQL | 2048 MB | Yes | Yes |
-| [Padloc](https://github.com/padloc/padloc) | 62 | 2.9k | LevelDB | about 512 MB | No | No |
+| [Padloc](https://github.com/padloc/padloc) | 87 | 2.9k | LevelDB | about 512 MB | No | No |
 
 Full details, sources and badges: https://selfhostscore.com/alternatives/1password/
 
@@ -261,7 +261,7 @@ Full details, sources and badges: https://selfhostscore.com/alternatives/algolia
 |---|---|---|---|---|---|---|
 | [YOURLS](https://github.com/YOURLS/YOURLS) | 93 | 12k | MySQL/MariaDB | about 256 MB | Yes | Yes |
 | [Shlink](https://github.com/shlinkio/shlink) | 90 | 5.5k | MySQL/MariaDB | about 512 MB | Yes | Yes |
-| [Kutt](https://github.com/thedevs-network/kutt) | 88 | 11k | SQLite | about 512 MB | Yes | Yes |
+| [Kutt](https://github.com/thedevs-network/kutt) | 87 | 11k | SQLite | about 512 MB | Yes | Yes |
 
 Full details, sources and badges: https://selfhostscore.com/alternatives/bitly/
 
