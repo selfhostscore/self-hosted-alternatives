@@ -33,7 +33,7 @@ Open your project's page on the site (`https://selfhostscore.com/self-host/<slug
 
 Data (`data/seed.json`, `data/tools.json`, the tables in this README and `awesome.md`): [CC BY 4.0](DATA-LICENSE.md), free to use, remix and republish with a link to <https://selfhostscore.com>. Code: [MIT](LICENSE).
 
-_Data updated 2026-12-12. The tables below are generated: edit [data/seed.json](data/seed.json), not this file._
+_Data updated 2026-12-13. The tables below are generated: edit [data/seed.json](data/seed.json), not this file._
 
 ## Airtable alternatives
 
@@ -42,7 +42,7 @@ _Data updated 2026-12-12. The tables below are generated: edit [data/seed.json](
 | [NocoDB](https://github.com/nocodb/nocodb) | 99 | 66k | PostgreSQL | about 2048 MB | Yes | Yes |
 | [Teable](https://github.com/teableio/teable) | 95 | 22k | PostgreSQL | 4096 MB | Yes | Yes |
 | [Grist](https://github.com/gristlabs/grist-core) | 93 | 12k | none / embedded | 200 MB | Yes | Yes |
-| [Baserow](https://github.com/baserow/baserow) | 91 | 6.5k | PostgreSQL | 2048 MB | Yes | Yes |
+| [Baserow](https://github.com/baserow/baserow) | 91 | 6.6k | PostgreSQL | 2048 MB | Yes | Yes |
 
 Full details, sources and badges: https://selfhostscore.com/alternatives/airtable/
 
@@ -51,8 +51,8 @@ Full details, sources and badges: https://selfhostscore.com/alternatives/airtabl
 | Alternative | Health | Stars | Database | Min RAM | ARM64 / Pi | One-click |
 |---|---|---|---|---|---|---|
 | [AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) | 99 | 80k | PostgreSQL | about 2048 MB | Yes | Yes |
-| [AFFiNE](https://github.com/toeverything/AFFiNE) | 98 | 83k | PostgreSQL | 2048 MB | Yes | Yes |
 | [Outline](https://github.com/outline/outline) | 98 | 42k | PostgreSQL | 512 MB | Yes | Yes |
+| [AFFiNE](https://github.com/toeverything/AFFiNE) | 97 | 83k | PostgreSQL | 2048 MB | Yes | Yes |
 | [Docmost](https://github.com/docmost/docmost) | 95 | 23k | PostgreSQL | about 1024 MB | Yes | Yes |
 
 Full details, sources and badges: https://selfhostscore.com/alternatives/notion/
@@ -160,7 +160,7 @@ Full details, sources and badges: https://selfhostscore.com/alternatives/auth0/
 
 | Alternative | Health | Stars | Database | Min RAM | ARM64 / Pi | One-click |
 |---|---|---|---|---|---|---|
-| [Uptime Kuma](https://github.com/louislam/uptime-kuma) | 100 | 95k | SQLite | about 256 MB | Yes | Yes |
+| [Uptime Kuma](https://github.com/louislam/uptime-kuma) | 100 | 96k | SQLite | about 256 MB | Yes | Yes |
 | [SigNoz](https://github.com/SigNoz/signoz) | 97 | 33k | ClickHouse | 4096 MB | No | Yes |
 | [OpenObserve](https://github.com/openobserve/openobserve) | 95 | 23k | none / embedded | about 512 MB | Yes | Yes |
 
@@ -200,7 +200,7 @@ Full details, sources and badges: https://selfhostscore.com/alternatives/docusig
 
 | Alternative | Health | Stars | Database | Min RAM | ARM64 / Pi | One-click |
 |---|---|---|---|---|---|---|
-| [Vaultwarden](https://github.com/dani-garcia/vaultwarden) | 98 | 72k | SQLite | 512 MB | Yes | Yes |
+| [Vaultwarden](https://github.com/dani-garcia/vaultwarden) | 98 | 73k | SQLite | 512 MB | Yes | Yes |
 | [Passbolt](https://github.com/passbolt/passbolt_api) | 90 | 6.3k | MariaDB/MySQL | 2048 MB | Yes | Yes |
 | [Padloc](https://github.com/padloc/padloc) | 87 | 2.9k | LevelDB | about 512 MB | No | No |
 
@@ -331,8 +331,8 @@ Full details, sources and badges: https://selfhostscore.com/alternatives/circlec
 |---|---|---|---|---|---|---|
 | [Twenty](https://github.com/twentyhq/twenty) | 100 | 62k | PostgreSQL | 2048 MB | Yes | Yes |
 | [Krayin](https://github.com/krayin/laravel-crm) | 95 | 24k | MySQL | 4096 MB | No | Yes |
-| [SuiteCRM](https://github.com/salesagility/SuiteCRM) | 91 | 5.9k | MySQL/MariaDB | about 2048 MB | No | Yes |
 | [EspoCRM](https://github.com/espocrm/espocrm) | 90 | 3.7k | MySQL/MariaDB | about 512 MB | Yes | Yes |
+| [SuiteCRM](https://github.com/salesagility/SuiteCRM) | 90 | 5.9k | MySQL/MariaDB | about 2048 MB | No | Yes |
 
 Full details, sources and badges: https://selfhostscore.com/alternatives/salesforce/
 
