@@ -33,7 +33,7 @@ Open your project's page on the site (`https://selfhostscore.com/self-host/<slug
 
 Data (`data/seed.json`, `data/tools.json`, the tables in this README and `awesome.md`): [CC BY 4.0](DATA-LICENSE.md), free to use, remix and republish with a link to <https://selfhostscore.com>. Code: [MIT](LICENSE).
 
-_Data updated 2026-12-14. The tables below are generated: edit [data/seed.json](data/seed.json), not this file._
+_Data updated 2026-12-16. The tables below are generated: edit [data/seed.json](data/seed.json), not this file._
 
 ## Airtable alternatives
 
@@ -112,7 +112,7 @@ Full details, sources and badges: https://selfhostscore.com/alternatives/slack/
 | Alternative | Health | Stars | Database | Min RAM | ARM64 / Pi | One-click |
 |---|---|---|---|---|---|---|
 | [Outline](https://github.com/outline/outline) | 98 | 42k | PostgreSQL | 512 MB | Yes | Yes |
-| [Wiki.js](https://github.com/requarks/wiki) | 97 | 29k | PostgreSQL | 512 MB | Yes | Yes |
+| [Wiki.js](https://github.com/requarks/wiki) | 97 | 30k | PostgreSQL | 512 MB | Yes | Yes |
 | [BookStack](https://github.com/BookStackApp/BookStack) | 96 | 19k | MySQL >= 8 | about 1024 MB | No | Yes |
 
 Full details, sources and badges: https://selfhostscore.com/alternatives/confluence/
@@ -170,7 +170,7 @@ Full details, sources and badges: https://selfhostscore.com/alternatives/datadog
 
 | Alternative | Health | Stars | Database | Min RAM | ARM64 / Pi | One-click |
 |---|---|---|---|---|---|---|
-| [Chatwoot](https://github.com/chatwoot/chatwoot) | 100 | 41k | PostgreSQL | 4096 MB | No | Yes |
+| [Chatwoot](https://github.com/chatwoot/chatwoot) | 100 | 42k | PostgreSQL | 4096 MB | No | Yes |
 | [Zammad](https://github.com/zammad/zammad) | 91 | 6.2k | PostgreSQL | 4096 MB | Yes | Yes |
 | [FreeScout](https://github.com/freescout-help-desk/freescout) | 91 | 4.7k | MySQL/MariaDB | about 1024 MB | Yes | Yes |
 
@@ -229,7 +229,7 @@ Full details, sources and badges: https://selfhostscore.com/alternatives/mailchi
 
 | Alternative | Health | Stars | Database | Min RAM | ARM64 / Pi | One-click |
 |---|---|---|---|---|---|---|
-| [Chatwoot](https://github.com/chatwoot/chatwoot) | 100 | 41k | PostgreSQL | 4096 MB | No | Yes |
+| [Chatwoot](https://github.com/chatwoot/chatwoot) | 100 | 42k | PostgreSQL | 4096 MB | No | Yes |
 | [Chaskiq](https://github.com/chaskiq/chaskiq) | 50 | 3.6k | PostgreSQL | about 2048 MB | No | Yes |
 | [Papercups](https://github.com/papercups-io/papercups) | 30 | 6.1k | PostgreSQL | about 1024 MB | No | Yes |
 
@@ -242,7 +242,7 @@ Full details, sources and badges: https://selfhostscore.com/alternatives/interco
 | [Plane](https://github.com/makeplane/plane) | 99 | 64k | PostgreSQL | 4096 MB | Yes | Yes |
 | [OpenProject](https://github.com/opf/openproject) | 96 | 18k | PostgreSQL | 4096 MB | Yes | Yes |
 | [Redmine](https://github.com/redmine/redmine) | 73 | 6.1k | PostgreSQL | about 1024 MB | Yes | Yes |
-| [Taiga](https://github.com/taigaio/taiga) | 27 | 580 | PostgreSQL | about 1024 MB | No | Yes |
+| [Taiga](https://github.com/taigaio/taiga) | 27 | 579 | PostgreSQL | about 1024 MB | No | Yes |
 
 Full details, sources and badges: https://selfhostscore.com/alternatives/jira/
 
@@ -331,8 +331,8 @@ Full details, sources and badges: https://selfhostscore.com/alternatives/circlec
 |---|---|---|---|---|---|---|
 | [Twenty](https://github.com/twentyhq/twenty) | 100 | 62k | PostgreSQL | 2048 MB | Yes | Yes |
 | [Krayin](https://github.com/krayin/laravel-crm) | 95 | 24k | MySQL | 4096 MB | No | Yes |
+| [SuiteCRM](https://github.com/salesagility/SuiteCRM) | 93 | 5.9k | MySQL/MariaDB | about 2048 MB | No | Yes |
 | [EspoCRM](https://github.com/espocrm/espocrm) | 90 | 3.7k | MySQL/MariaDB | about 512 MB | Yes | Yes |
-| [SuiteCRM](https://github.com/salesagility/SuiteCRM) | 90 | 5.9k | MySQL/MariaDB | about 2048 MB | No | Yes |
 
 Full details, sources and badges: https://selfhostscore.com/alternatives/salesforce/
 
@@ -369,7 +369,7 @@ Full details, sources and badges: https://selfhostscore.com/alternatives/statusp
 
 | Alternative | Health | Stars | Database | Min RAM | ARM64 / Pi | One-click |
 |---|---|---|---|---|---|---|
-| [Immich](https://github.com/immich-app/immich) | 100 | 121k | PostgreSQL | 6144 MB | Yes | Yes |
+| [Immich](https://github.com/immich-app/immich) | 100 | 122k | PostgreSQL | 6144 MB | Yes | Yes |
 | [PhotoPrism](https://github.com/photoprism/photoprism) | 98 | 41k | MariaDB | 4096 MB | Yes | Yes |
 | [LibrePhotos](https://github.com/LibrePhotos/librephotos) | 91 | 8.2k | PostgreSQL | about 4096 MB | Yes | Yes |
 
@@ -419,7 +419,7 @@ Full details, sources and badges: https://selfhostscore.com/alternatives/backbla
 
 | Alternative | Health | Stars | Database | Min RAM | ARM64 / Pi | One-click |
 |---|---|---|---|---|---|---|
-| [Firefly III](https://github.com/firefly-iii/firefly-iii) | 96 | 25k | MySQL/MariaDB | about 512 MB | Yes | Yes |
+| [Firefly III](https://github.com/firefly-iii/firefly-iii) | 96 | 26k | MySQL/MariaDB | about 512 MB | Yes | Yes |
 | [Akaunting](https://github.com/akaunting/akaunting) | 94 | 10k | MySQL/MariaDB | about 1024 MB | Yes | Yes |
 | [Invoice Ninja](https://github.com/invoiceninja/invoiceninja) | 94 | 11k | MySQL/MariaDB | about 1024 MB | Yes | Yes |
 
@@ -431,7 +431,7 @@ Full details, sources and badges: https://selfhostscore.com/alternatives/quickbo
 |---|---|---|---|---|---|---|
 | [ERPNext](https://github.com/frappe/erpnext) | 100 | 42k | MariaDB | about 4096 MB | Yes | Yes |
 | [Dolibarr](https://github.com/Dolibarr/dolibarr) | 94 | 8.0k | MariaDB/MySQL | about 512 MB | Yes | Yes |
-| [Odoo](https://github.com/odoo/odoo) | 80 | 56k | PostgreSQL | about 2048 MB | Yes | Yes |
+| [Odoo](https://github.com/odoo/odoo) | 80 | 57k | PostgreSQL | about 2048 MB | Yes | Yes |
 
 Full details, sources and badges: https://selfhostscore.com/alternatives/sap/
 
