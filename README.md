@@ -33,7 +33,7 @@ Open your project's page on the site (`https://selfhostscore.com/self-host/<slug
 
 Data (`data/seed.json`, `data/tools.json`, the tables in this README and `awesome.md`): [CC BY 4.0](DATA-LICENSE.md), free to use, remix and republish with a link to <https://selfhostscore.com>. Code: [MIT](LICENSE).
 
-_Data updated 2026-12-18. The tables below are generated: edit [data/seed.json](data/seed.json), not this file._
+_Data updated 2026-12-19. The tables below are generated: edit [data/seed.json](data/seed.json), not this file._
 
 ## Airtable alternatives
 
@@ -83,7 +83,7 @@ Full details, sources and badges: https://selfhostscore.com/alternatives/zapier/
 | Alternative | Health | Stars | Database | Min RAM | ARM64 / Pi | One-click |
 |---|---|---|---|---|---|---|
 | [Easy!Appointments](https://github.com/alextselegidis/easyappointments) | 91 | 4.5k | MySQL | about 512 MB | Yes | Yes |
-| [Cal.diy](https://github.com/calcom/cal.diy) | 89 | 51k | PostgreSQL | about 2048 MB | Yes | Yes |
+| [Cal.diy](https://github.com/calcom/cal.diy) | 88 | 51k | PostgreSQL | about 2048 MB | Yes | Yes |
 
 Full details, sources and badges: https://selfhostscore.com/alternatives/calendly/
 
@@ -282,7 +282,7 @@ Full details, sources and badges: https://selfhostscore.com/alternatives/firebas
 | Alternative | Health | Stars | Database | Min RAM | ARM64 / Pi | One-click |
 |---|---|---|---|---|---|---|
 | [Meilisearch](https://github.com/meilisearch/meilisearch) | 98 | 60k | none / embedded | about 512 MB | Yes | Yes |
-| [Typesense](https://github.com/typesense/typesense) | 87 | 27k | none / embedded | about 256 MB | Yes | Yes |
+| [Typesense](https://github.com/typesense/typesense) | 86 | 27k | none / embedded | about 256 MB | Yes | Yes |
 
 Full details, sources and badges: https://selfhostscore.com/alternatives/algolia/
 
