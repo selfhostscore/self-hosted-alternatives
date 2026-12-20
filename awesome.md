@@ -2,7 +2,7 @@
 
 Open-source, self-hostable alternatives to popular SaaS, each with a **Self-Host Health Score** (live GitHub activity, releases, stars and forks) and a **deploy footprint** with sources and a confidence level (minimum RAM, database, ARM64 and Raspberry Pi support, one-click deploy).
 
-Interactive site: https://selfhostscore.com. Dataset: https://selfhostscore.com/api/tools.json. Methodology: https://selfhostscore.com/methodology/. Updated 2026-12-19.
+Interactive site: https://selfhostscore.com. Dataset: https://selfhostscore.com/api/tools.json. Methodology: https://selfhostscore.com/methodology/. Updated 2026-12-20.
 
 ## Airtable alternatives
 
@@ -51,7 +51,7 @@ Full details, sources and badges: https://selfhostscore.com/alternatives/zapier/
 
 | Alternative | Health | Stars | Database | Min RAM | ARM64 / Pi | One-click |
 |---|---|---|---|---|---|---|
-| [Easy!Appointments](https://github.com/alextselegidis/easyappointments) | 91 | 4.5k | MySQL | about 512 MB | Yes | Yes |
+| [Easy!Appointments](https://github.com/alextselegidis/easyappointments) | 91 | 4.6k | MySQL | about 512 MB | Yes | Yes |
 | [Cal.diy](https://github.com/calcom/cal.diy) | 88 | 51k | PostgreSQL | about 2048 MB | Yes | Yes |
 
 Full details, sources and badges: https://selfhostscore.com/alternatives/calendly/
@@ -242,7 +242,7 @@ Full details, sources and badges: https://selfhostscore.com/alternatives/looker/
 | [Appwrite](https://github.com/appwrite/appwrite) | 99 | 59k | MongoDB | 4096 MB | Yes | Yes |
 | [Supabase](https://github.com/supabase/supabase) | 98 | 116k | PostgreSQL | 4096 MB | Yes | Yes |
 | [Nhost](https://github.com/nhost/nhost) | 92 | 9.4k | PostgreSQL | about 4096 MB | Yes | Yes |
-| [PocketBase](https://github.com/pocketbase/pocketbase) | 76 | 62k | SQLite | about 512 MB | Yes | Yes |
+| [PocketBase](https://github.com/pocketbase/pocketbase) | 75 | 62k | SQLite | about 512 MB | Yes | Yes |
 
 Full details, sources and badges: https://selfhostscore.com/alternatives/firebase/
 
@@ -338,7 +338,7 @@ Full details, sources and badges: https://selfhostscore.com/alternatives/statusp
 
 | Alternative | Health | Stars | Database | Min RAM | ARM64 / Pi | One-click |
 |---|---|---|---|---|---|---|
-| [Immich](https://github.com/immich-app/immich) | 100 | 122k | PostgreSQL | 6144 MB | Yes | Yes |
+| [Immich](https://github.com/immich-app/immich) | 100 | 123k | PostgreSQL | 6144 MB | Yes | Yes |
 | [PhotoPrism](https://github.com/photoprism/photoprism) | 98 | 41k | MariaDB | 4096 MB | Yes | Yes |
 | [LibrePhotos](https://github.com/LibrePhotos/librephotos) | 91 | 8.2k | PostgreSQL | about 4096 MB | Yes | Yes |
 
