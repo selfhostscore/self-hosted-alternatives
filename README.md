@@ -33,7 +33,7 @@ Open your project's page on the site (`https://selfhostscore.com/self-host/<slug
 
 Data (`data/seed.json`, `data/tools.json`, the tables in this README and `awesome.md`): [CC BY 4.0](DATA-LICENSE.md), free to use, remix and republish with a link to <https://selfhostscore.com>. Code: [MIT](LICENSE).
 
-_Data updated 2026-12-21. The tables below are generated: edit [data/seed.json](data/seed.json), not this file._
+_Data updated 2026-12-22. The tables below are generated: edit [data/seed.json](data/seed.json), not this file._
 
 ## Airtable alternatives
 
@@ -103,7 +103,7 @@ Full details, sources and badges: https://selfhostscore.com/alternatives/trello/
 |---|---|---|---|---|---|---|
 | [Rocket.Chat](https://github.com/RocketChat/Rocket.Chat) | 100 | 47k | MongoDB | 4096 MB | Yes | Yes |
 | [Mattermost](https://github.com/mattermost/mattermost) | 99 | 40k | PostgreSQL | 2048 MB | No | Yes |
-| [Zulip](https://github.com/zulip/zulip) | 99 | 26k | PostgreSQL | 2048 MB | No | Yes |
+| [Zulip](https://github.com/zulip/zulip) | 99 | 27k | PostgreSQL | 2048 MB | No | Yes |
 
 Full details, sources and badges: https://selfhostscore.com/alternatives/slack/
 
@@ -150,7 +150,7 @@ Full details, sources and badges: https://selfhostscore.com/alternatives/heroku/
 
 | Alternative | Health | Stars | Database | Min RAM | ARM64 / Pi | One-click |
 |---|---|---|---|---|---|---|
-| [Keycloak](https://github.com/keycloak/keycloak) | 99 | 38k | PostgreSQL | 1250 MB | Yes | Yes |
+| [Keycloak](https://github.com/keycloak/keycloak) | 99 | 39k | PostgreSQL | 1250 MB | Yes | Yes |
 | [Authentik](https://github.com/goauthentik/authentik) | 97 | 27k | PostgreSQL | 2048 MB | Yes | Yes |
 | [Zitadel](https://github.com/zitadel/zitadel) | 94 | 16k | PostgreSQL | 512 MB | Yes | Yes |
 
@@ -239,7 +239,7 @@ Full details, sources and badges: https://selfhostscore.com/alternatives/interco
 
 | Alternative | Health | Stars | Database | Min RAM | ARM64 / Pi | One-click |
 |---|---|---|---|---|---|---|
-| [Plane](https://github.com/makeplane/plane) | 99 | 64k | PostgreSQL | 4096 MB | Yes | Yes |
+| [Plane](https://github.com/makeplane/plane) | 99 | 65k | PostgreSQL | 4096 MB | Yes | Yes |
 | [OpenProject](https://github.com/opf/openproject) | 97 | 19k | PostgreSQL | 4096 MB | Yes | Yes |
 | [Redmine](https://github.com/redmine/redmine) | 73 | 6.1k | PostgreSQL | about 1024 MB | Yes | Yes |
 | [Taiga](https://github.com/taigaio/taiga) | 27 | 579 | PostgreSQL | about 1024 MB | No | Yes |
@@ -369,7 +369,7 @@ Full details, sources and badges: https://selfhostscore.com/alternatives/statusp
 
 | Alternative | Health | Stars | Database | Min RAM | ARM64 / Pi | One-click |
 |---|---|---|---|---|---|---|
-| [Immich](https://github.com/immich-app/immich) | 100 | 123k | PostgreSQL | 6144 MB | Yes | Yes |
+| [Immich](https://github.com/immich-app/immich) | 100 | 124k | PostgreSQL | 6144 MB | Yes | Yes |
 | [PhotoPrism](https://github.com/photoprism/photoprism) | 98 | 41k | MariaDB | 4096 MB | Yes | Yes |
 | [LibrePhotos](https://github.com/LibrePhotos/librephotos) | 91 | 8.2k | PostgreSQL | about 4096 MB | Yes | Yes |
 
@@ -390,8 +390,8 @@ Full details, sources and badges: https://selfhostscore.com/alternatives/evernot
 | Alternative | Health | Stars | Database | Min RAM | ARM64 / Pi | One-click |
 |---|---|---|---|---|---|---|
 | [Karakeep](https://github.com/karakeep-app/karakeep) | 96 | 31k | SQLite | about 2048 MB | Yes | Yes |
-| [Linkding](https://github.com/sissbruecker/linkding) | 93 | 12k | SQLite | about 256 MB | Yes | Yes |
 | [Wallabag](https://github.com/wallabag/wallabag) | 93 | 13k | SQLite | about 512 MB | No | Yes |
+| [Linkding](https://github.com/sissbruecker/linkding) | 92 | 12k | SQLite | about 256 MB | Yes | Yes |
 
 Full details, sources and badges: https://selfhostscore.com/alternatives/pocket/
 
@@ -411,7 +411,7 @@ Full details, sources and badges: https://selfhostscore.com/alternatives/nextdns
 |---|---|---|---|---|---|---|
 | [Restic](https://github.com/restic/restic) | 96 | 38k | none / embedded | about 1024 MB | Yes | No |
 | [Duplicati](https://github.com/duplicati/duplicati) | 93 | 15k | SQLite | about 256 MB | Yes | Yes |
-| [Kopia](https://github.com/kopia/kopia) | 88 | 15k | none / embedded | about 256 MB | Yes | Yes |
+| [Kopia](https://github.com/kopia/kopia) | 87 | 15k | none / embedded | about 256 MB | Yes | Yes |
 
 Full details, sources and badges: https://selfhostscore.com/alternatives/backblaze/
 
