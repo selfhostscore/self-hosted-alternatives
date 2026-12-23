@@ -2,7 +2,7 @@
 
 Open-source, self-hostable alternatives to popular SaaS, each with a **Self-Host Health Score** (live GitHub activity, releases, stars and forks) and a **deploy footprint** with sources and a confidence level (minimum RAM, database, ARM64 and Raspberry Pi support, one-click deploy).
 
-Interactive site: https://selfhostscore.com. Dataset: https://selfhostscore.com/api/tools.json. Methodology: https://selfhostscore.com/methodology/. Updated 2026-12-22.
+Interactive site: https://selfhostscore.com. Dataset: https://selfhostscore.com/api/tools.json. Methodology: https://selfhostscore.com/methodology/. Updated 2026-12-23.
 
 ## Airtable alternatives
 
@@ -190,7 +190,7 @@ Full details, sources and badges: https://selfhostscore.com/alternatives/loom/
 |---|---|---|---|---|---|---|
 | [Listmonk](https://github.com/knadh/listmonk) | 96 | 25k | PostgreSQL | 512 MB | Yes | Yes |
 | [Mautic](https://github.com/mautic/mautic) | 95 | 11k | MySQL/MariaDB | about 2048 MB | Yes | Yes |
-| [phpList](https://github.com/phpList/phplist3) | 85 | 884 | MySQL/MariaDB | about 512 MB | No | No |
+| [phpList](https://github.com/phpList/phplist3) | 85 | 885 | MySQL/MariaDB | about 512 MB | No | No |
 
 Full details, sources and badges: https://selfhostscore.com/alternatives/mailchimp/
 
@@ -290,7 +290,7 @@ Full details, sources and badges: https://selfhostscore.com/alternatives/github/
 |---|---|---|---|---|---|---|
 | [Drone](https://github.com/harness/drone) | 97 | 39k | PostgreSQL | 1024 MB | Yes | No |
 | [Woodpecker CI](https://github.com/woodpecker-ci/woodpecker) | 92 | 8.4k | SQLite | 200 MB | Yes | Yes |
-| [Concourse](https://github.com/concourse/concourse) | 92 | 7.9k | PostgreSQL | about 2048 MB | Yes | No |
+| [Concourse](https://github.com/concourse/concourse) | 92 | 8.0k | PostgreSQL | about 2048 MB | Yes | No |
 
 Full details, sources and badges: https://selfhostscore.com/alternatives/circleci/
 
@@ -340,7 +340,7 @@ Full details, sources and badges: https://selfhostscore.com/alternatives/statusp
 |---|---|---|---|---|---|---|
 | [Immich](https://github.com/immich-app/immich) | 100 | 124k | PostgreSQL | 6144 MB | Yes | Yes |
 | [PhotoPrism](https://github.com/photoprism/photoprism) | 98 | 41k | MariaDB | 4096 MB | Yes | Yes |
-| [LibrePhotos](https://github.com/LibrePhotos/librephotos) | 91 | 8.2k | PostgreSQL | about 4096 MB | Yes | Yes |
+| [LibrePhotos](https://github.com/LibrePhotos/librephotos) | 91 | 8.3k | PostgreSQL | about 4096 MB | Yes | Yes |
 
 Full details, sources and badges: https://selfhostscore.com/alternatives/google-photos/
 
