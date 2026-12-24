@@ -2,7 +2,7 @@
 
 Open-source, self-hostable alternatives to popular SaaS, each with a **Self-Host Health Score** (live GitHub activity, releases, stars and forks) and a **deploy footprint** with sources and a confidence level (minimum RAM, database, ARM64 and Raspberry Pi support, one-click deploy).
 
-Interactive site: https://selfhostscore.com. Dataset: https://selfhostscore.com/api/tools.json. Methodology: https://selfhostscore.com/methodology/. Updated 2026-12-23.
+Interactive site: https://selfhostscore.com. Dataset: https://selfhostscore.com/api/tools.json. Methodology: https://selfhostscore.com/methodology/. Updated 2026-12-24.
 
 ## Airtable alternatives
 
@@ -131,7 +131,7 @@ Full details, sources and badges: https://selfhostscore.com/alternatives/auth0/
 |---|---|---|---|---|---|---|
 | [Uptime Kuma](https://github.com/louislam/uptime-kuma) | 100 | 96k | SQLite | about 256 MB | Yes | Yes |
 | [SigNoz](https://github.com/SigNoz/signoz) | 97 | 33k | ClickHouse | 4096 MB | No | Yes |
-| [OpenObserve](https://github.com/openobserve/openobserve) | 95 | 23k | none / embedded | about 512 MB | Yes | Yes |
+| [OpenObserve](https://github.com/openobserve/openobserve) | 95 | 24k | none / embedded | about 512 MB | Yes | Yes |
 
 Full details, sources and badges: https://selfhostscore.com/alternatives/datadog/
 
@@ -199,7 +199,7 @@ Full details, sources and badges: https://selfhostscore.com/alternatives/mailchi
 | Alternative | Health | Stars | Database | Min RAM | ARM64 / Pi | One-click |
 |---|---|---|---|---|---|---|
 | [Chatwoot](https://github.com/chatwoot/chatwoot) | 100 | 42k | PostgreSQL | 4096 MB | No | Yes |
-| [Chaskiq](https://github.com/chaskiq/chaskiq) | 49 | 3.6k | PostgreSQL | about 2048 MB | No | Yes |
+| [Chaskiq](https://github.com/chaskiq/chaskiq) | 64 | 3.6k | PostgreSQL | about 2048 MB | No | Yes |
 | [Papercups](https://github.com/papercups-io/papercups) | 30 | 6.1k | PostgreSQL | about 1024 MB | No | Yes |
 
 Full details, sources and badges: https://selfhostscore.com/alternatives/intercom/
@@ -289,8 +289,8 @@ Full details, sources and badges: https://selfhostscore.com/alternatives/github/
 | Alternative | Health | Stars | Database | Min RAM | ARM64 / Pi | One-click |
 |---|---|---|---|---|---|---|
 | [Drone](https://github.com/harness/drone) | 97 | 39k | PostgreSQL | 1024 MB | Yes | No |
-| [Woodpecker CI](https://github.com/woodpecker-ci/woodpecker) | 92 | 8.4k | SQLite | 200 MB | Yes | Yes |
-| [Concourse](https://github.com/concourse/concourse) | 92 | 8.0k | PostgreSQL | about 2048 MB | Yes | No |
+| [Woodpecker CI](https://github.com/woodpecker-ci/woodpecker) | 92 | 8.5k | SQLite | 200 MB | Yes | Yes |
+| [Concourse](https://github.com/concourse/concourse) | 92 | 7.9k | PostgreSQL | about 2048 MB | Yes | No |
 
 Full details, sources and badges: https://selfhostscore.com/alternatives/circleci/
 
@@ -301,7 +301,7 @@ Full details, sources and badges: https://selfhostscore.com/alternatives/circlec
 | [Twenty](https://github.com/twentyhq/twenty) | 100 | 63k | PostgreSQL | 2048 MB | Yes | Yes |
 | [Krayin](https://github.com/krayin/laravel-crm) | 95 | 24k | MySQL | 4096 MB | No | Yes |
 | [SuiteCRM](https://github.com/salesagility/SuiteCRM) | 93 | 5.9k | MySQL/MariaDB | about 2048 MB | No | Yes |
-| [EspoCRM](https://github.com/espocrm/espocrm) | 90 | 3.7k | MySQL/MariaDB | about 512 MB | Yes | Yes |
+| [EspoCRM](https://github.com/espocrm/espocrm) | 90 | 3.8k | MySQL/MariaDB | about 512 MB | Yes | Yes |
 
 Full details, sources and badges: https://selfhostscore.com/alternatives/salesforce/
 
@@ -369,7 +369,7 @@ Full details, sources and badges: https://selfhostscore.com/alternatives/pocket/
 | Alternative | Health | Stars | Database | Min RAM | ARM64 / Pi | One-click |
 |---|---|---|---|---|---|---|
 | [Pi-hole](https://github.com/pi-hole/pi-hole) | 98 | 63k | none / embedded | 512 MB | Yes | No |
-| [AdGuard Home](https://github.com/AdguardTeam/AdGuardHome) | 97 | 39k | none / embedded | about 256 MB | Yes | No |
+| [AdGuard Home](https://github.com/AdguardTeam/AdGuardHome) | 97 | 40k | none / embedded | about 256 MB | Yes | No |
 | [Technitium DNS](https://github.com/TechnitiumSoftware/DnsServer) | 92 | 11k | none / embedded | about 512 MB | Yes | No |
 
 Full details, sources and badges: https://selfhostscore.com/alternatives/nextdns/
