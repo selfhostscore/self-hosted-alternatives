@@ -2,7 +2,7 @@
 
 Open-source, self-hostable alternatives to popular SaaS, each with a **Self-Host Health Score** (live GitHub activity, releases, stars and forks) and a **deploy footprint** with sources and a confidence level (minimum RAM, database, ARM64 and Raspberry Pi support, one-click deploy).
 
-Interactive site: https://selfhostscore.com. Dataset: https://selfhostscore.com/api/tools.json. Methodology: https://selfhostscore.com/methodology/. Updated 2026-12-24.
+Interactive site: https://selfhostscore.com. Dataset: https://selfhostscore.com/api/tools.json. Methodology: https://selfhostscore.com/methodology/. Updated 2026-12-25.
 
 ## Airtable alternatives
 
@@ -231,7 +231,7 @@ Full details, sources and badges: https://selfhostscore.com/alternatives/dropbox
 |---|---|---|---|---|---|---|
 | [Metabase](https://github.com/metabase/metabase) | 99 | 51k | PostgreSQL | 1024 MB | No | Yes |
 | [Redash](https://github.com/getredash/redash) | 98 | 29k | PostgreSQL | 4096 MB | No | Yes |
-| [Apache Superset](https://github.com/apache/superset) | 93 | 76k | PostgreSQL | about 4096 MB | Yes | Yes |
+| [Apache Superset](https://github.com/apache/superset) | 92 | 76k | PostgreSQL | about 4096 MB | Yes | Yes |
 
 Full details, sources and badges: https://selfhostscore.com/alternatives/looker/
 
@@ -260,7 +260,7 @@ Full details, sources and badges: https://selfhostscore.com/alternatives/algolia
 | Alternative | Health | Stars | Database | Min RAM | ARM64 / Pi | One-click |
 |---|---|---|---|---|---|---|
 | [Kutt](https://github.com/thedevs-network/kutt) | 94 | 11k | SQLite | about 512 MB | Yes | Yes |
-| [YOURLS](https://github.com/YOURLS/YOURLS) | 93 | 12k | MySQL/MariaDB | about 256 MB | Yes | Yes |
+| [YOURLS](https://github.com/YOURLS/YOURLS) | 92 | 12k | MySQL/MariaDB | about 256 MB | Yes | Yes |
 | [Shlink](https://github.com/shlinkio/shlink) | 90 | 5.5k | MySQL/MariaDB | about 512 MB | Yes | Yes |
 
 Full details, sources and badges: https://selfhostscore.com/alternatives/bitly/
@@ -269,7 +269,7 @@ Full details, sources and badges: https://selfhostscore.com/alternatives/bitly/
 
 | Alternative | Health | Stars | Database | Min RAM | ARM64 / Pi | One-click |
 |---|---|---|---|---|---|---|
-| [Jitsi Meet](https://github.com/jitsi/jitsi-meet) | 99 | 30k | none / embedded | 2048 MB | Yes | Yes |
+| [Jitsi Meet](https://github.com/jitsi/jitsi-meet) | 99 | 31k | none / embedded | 2048 MB | Yes | Yes |
 | [BigBlueButton](https://github.com/bigbluebutton/bigbluebutton) | 95 | 9.3k | PostgreSQL | 16384 MB | No | Yes |
 
 Full details, sources and badges: https://selfhostscore.com/alternatives/zoom/
