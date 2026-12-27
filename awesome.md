@@ -2,7 +2,7 @@
 
 Open-source, self-hostable alternatives to popular SaaS, each with a **Self-Host Health Score** (live GitHub activity, releases, stars and forks) and a **deploy footprint** with sources and a confidence level (minimum RAM, database, ARM64 and Raspberry Pi support, one-click deploy).
 
-Interactive site: https://selfhostscore.com. Dataset: https://selfhostscore.com/api/tools.json. Methodology: https://selfhostscore.com/methodology/. Updated 2026-12-26.
+Interactive site: https://selfhostscore.com. Dataset: https://selfhostscore.com/api/tools.json. Methodology: https://selfhostscore.com/methodology/. Updated 2026-12-27.
 
 ## Airtable alternatives
 
@@ -20,8 +20,8 @@ Full details, sources and badges: https://selfhostscore.com/alternatives/airtabl
 | Alternative | Health | Stars | Database | Min RAM | ARM64 / Pi | One-click |
 |---|---|---|---|---|---|---|
 | [AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) | 99 | 81k | PostgreSQL | about 2048 MB | Yes | Yes |
+| [AFFiNE](https://github.com/toeverything/AFFiNE) | 99 | 83k | PostgreSQL | 2048 MB | Yes | Yes |
 | [Outline](https://github.com/outline/outline) | 98 | 42k | PostgreSQL | 512 MB | Yes | Yes |
-| [AFFiNE](https://github.com/toeverything/AFFiNE) | 97 | 83k | PostgreSQL | 2048 MB | Yes | Yes |
 | [Docmost](https://github.com/docmost/docmost) | 95 | 23k | PostgreSQL | about 1024 MB | Yes | Yes |
 
 Full details, sources and badges: https://selfhostscore.com/alternatives/notion/
@@ -310,7 +310,7 @@ Full details, sources and badges: https://selfhostscore.com/alternatives/salesfo
 | Alternative | Health | Stars | Database | Min RAM | ARM64 / Pi | One-click |
 |---|---|---|---|---|---|---|
 | [Infisical](https://github.com/Infisical/infisical) | 97 | 35k | PostgreSQL | 4096 MB | Yes | Yes |
-| [OpenBao](https://github.com/openbao/openbao) | 92 | 9.8k | none / embedded | about 256 MB | Yes | Yes |
+| [OpenBao](https://github.com/openbao/openbao) | 92 | 9.9k | none / embedded | about 256 MB | Yes | Yes |
 
 Full details, sources and badges: https://selfhostscore.com/alternatives/doppler/
 
@@ -411,6 +411,6 @@ Full details, sources and badges: https://selfhostscore.com/alternatives/sap/
 | [Ghost](https://github.com/TryGhost/Ghost) | 100 | 56k | MySQL 8 | 1024 MB | Yes | Yes |
 | [Strapi](https://github.com/strapi/strapi) | 100 | 74k | PostgreSQL | 2048 MB | No | Yes |
 | [Payload](https://github.com/payloadcms/payload) | 99 | 46k | MongoDB | about 512 MB | Yes | Yes |
-| [Directus](https://github.com/directus/directus) | 98 | 39k | PostgreSQL | 512 MB | Yes | Yes |
+| [Directus](https://github.com/directus/directus) | 98 | 40k | PostgreSQL | 512 MB | Yes | Yes |
 
 Full details, sources and badges: https://selfhostscore.com/alternatives/wordpress/
