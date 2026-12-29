@@ -33,7 +33,7 @@ Open your project's page on the site (`https://selfhostscore.com/self-host/<slug
 
 Data (`data/seed.json`, `data/tools.json`, the tables in this README and `awesome.md`): [CC BY 4.0](DATA-LICENSE.md), free to use, remix and republish with a link to <https://selfhostscore.com>. Code: [MIT](LICENSE).
 
-_Data updated 2026-12-28. The tables below are generated: edit [data/seed.json](data/seed.json), not this file._
+_Data updated 2026-12-29. The tables below are generated: edit [data/seed.json](data/seed.json), not this file._
 
 ## Airtable alternatives
 
@@ -63,7 +63,7 @@ Full details, sources and badges: https://selfhostscore.com/alternatives/notion/
 |---|---|---|---|---|---|---|
 | [Appsmith](https://github.com/appsmithorg/appsmith) | 99 | 41k | MongoDB | 8192 MB | Yes | Yes |
 | [ToolJet](https://github.com/ToolJet/ToolJet) | 99 | 41k | PostgreSQL | 4096 MB | No | Yes |
-| [Budibase](https://github.com/Budibase/budibase) | 97 | 28k | CouchDB | 4096 MB | Yes | Yes |
+| [Budibase](https://github.com/Budibase/budibase) | 97 | 29k | CouchDB | 4096 MB | Yes | Yes |
 | [NocoBase](https://github.com/nocobase/nocobase) | 96 | 25k | PostgreSQL | 2048 MB | Yes | Yes |
 
 Full details, sources and badges: https://selfhostscore.com/alternatives/retool/
@@ -200,9 +200,9 @@ Full details, sources and badges: https://selfhostscore.com/alternatives/docusig
 
 | Alternative | Health | Stars | Database | Min RAM | ARM64 / Pi | One-click |
 |---|---|---|---|---|---|---|
-| [Vaultwarden](https://github.com/dani-garcia/vaultwarden) | 98 | 73k | SQLite | 512 MB | Yes | Yes |
+| [Vaultwarden](https://github.com/dani-garcia/vaultwarden) | 98 | 74k | SQLite | 512 MB | Yes | Yes |
 | [Passbolt](https://github.com/passbolt/passbolt_api) | 90 | 6.3k | MariaDB/MySQL | 2048 MB | Yes | Yes |
-| [Padloc](https://github.com/padloc/padloc) | 87 | 2.9k | LevelDB | about 512 MB | No | No |
+| [Padloc](https://github.com/padloc/padloc) | 87 | 3.0k | LevelDB | about 512 MB | No | No |
 
 Full details, sources and badges: https://selfhostscore.com/alternatives/1password/
 
@@ -221,7 +221,7 @@ Full details, sources and badges: https://selfhostscore.com/alternatives/loom/
 |---|---|---|---|---|---|---|
 | [Listmonk](https://github.com/knadh/listmonk) | 96 | 25k | PostgreSQL | 512 MB | Yes | Yes |
 | [Mautic](https://github.com/mautic/mautic) | 95 | 11k | MySQL/MariaDB | about 2048 MB | Yes | Yes |
-| [phpList](https://github.com/phpList/phplist3) | 85 | 886 | MySQL/MariaDB | about 512 MB | No | No |
+| [phpList](https://github.com/phpList/phplist3) | 85 | 887 | MySQL/MariaDB | about 512 MB | No | No |
 
 Full details, sources and badges: https://selfhostscore.com/alternatives/mailchimp/
 
@@ -273,7 +273,7 @@ Full details, sources and badges: https://selfhostscore.com/alternatives/looker/
 | [Appwrite](https://github.com/appwrite/appwrite) | 99 | 60k | MongoDB | 4096 MB | Yes | Yes |
 | [Supabase](https://github.com/supabase/supabase) | 97 | 117k | PostgreSQL | 4096 MB | Yes | Yes |
 | [Nhost](https://github.com/nhost/nhost) | 92 | 9.4k | PostgreSQL | about 4096 MB | Yes | Yes |
-| [PocketBase](https://github.com/pocketbase/pocketbase) | 75 | 62k | SQLite | about 512 MB | Yes | Yes |
+| [PocketBase](https://github.com/pocketbase/pocketbase) | 74 | 62k | SQLite | about 512 MB | Yes | Yes |
 
 Full details, sources and badges: https://selfhostscore.com/alternatives/firebase/
 
