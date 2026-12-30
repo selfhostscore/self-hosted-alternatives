@@ -2,7 +2,7 @@
 
 Open-source, self-hostable alternatives to popular SaaS, each with a **Self-Host Health Score** (live GitHub activity, releases, stars and forks) and a **deploy footprint** with sources and a confidence level (minimum RAM, database, ARM64 and Raspberry Pi support, one-click deploy).
 
-Interactive site: https://selfhostscore.com. Dataset: https://selfhostscore.com/api/tools.json. Methodology: https://selfhostscore.com/methodology/. Updated 2026-12-29.
+Interactive site: https://selfhostscore.com. Dataset: https://selfhostscore.com/api/tools.json. Methodology: https://selfhostscore.com/methodology/. Updated 2026-12-30.
 
 ## Airtable alternatives
 
@@ -141,7 +141,7 @@ Full details, sources and badges: https://selfhostscore.com/alternatives/datadog
 |---|---|---|---|---|---|---|
 | [Chatwoot](https://github.com/chatwoot/chatwoot) | 100 | 42k | PostgreSQL | 4096 MB | No | Yes |
 | [Zammad](https://github.com/zammad/zammad) | 91 | 6.2k | PostgreSQL | 4096 MB | Yes | Yes |
-| [FreeScout](https://github.com/freescout-help-desk/freescout) | 91 | 4.7k | MySQL/MariaDB | about 1024 MB | Yes | Yes |
+| [FreeScout](https://github.com/freescout-help-desk/freescout) | 91 | 4.8k | MySQL/MariaDB | about 1024 MB | Yes | Yes |
 
 Full details, sources and badges: https://selfhostscore.com/alternatives/zendesk/
 
